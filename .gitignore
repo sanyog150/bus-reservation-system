@@ -1,0 +1,74 @@
+# ========================
+# Python / Django (backend)
+# ========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+*.egg
+*.egg-info/
+dist/
+build/
+*.so
+.Python
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env/
+ENV/
+
+# Django sensitive / auto-generated
+backend/.env
+backend/db.sqlite3
+*.sqlite3
+
+# Migrations (optional — remove if you want to include them)
+# */migrations/
+
+# ========================
+# Node / React (frontend)
+# ========================
+node_modules/
+frontend/dist/
+frontend/dist-ssr/
+*.local
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editor / OS files
+.vscode/
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+.coverage.*
+.cache
+.pytest_cache/
+
+# mypy
+.mypy_cache/
+.dmypy.json
+
+# dotenv (never commit secrets)
+.env
+.env.*
+!.env.example
